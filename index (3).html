@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlanjaKu - Blanja Online Wonosobo, Aman lan Dipercaya</title>
+<style>
+:root{--g:#0b9f63;--gd:#087f4f;--gl:#e6f6ee;--o:#ff6b00;--r:#e53935;--t:#212121;--t2:#6d7588;--b:#e5e7eb;--bg:#f3f4f6;--y:#ffb800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--t);font-size:14px}
+body{background-color:#eef4fb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='150' viewBox='0 0 240 150'%3E%3Cdefs%3E%3Cpath id='c' d='M6 54C-1 40 13 30 25 34C27 18 47 10 61 20C71 8 95 12 99 30C113 28 123 40 115 50C113 58 105 60 99 58L13 58C9 58 7 56 6 54Z' fill='none' stroke-width='2.4' stroke-linecap='round'/%3E%3C/defs%3E%3Cg transform='translate(8 6) scale(.95)'%3E%3Cuse href='%23c' transform='translate(60 36) scale(1.00) translate(-60 -36)' stroke='%23c5d9ee'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.83) translate(-60 -36)' stroke='%23d3e3f3'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.66) translate(-60 -36)' stroke='%23dde9f6'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.49) translate(-60 -36)' stroke='%23e8f0f9'/%3E%3C/g%3E%3Cg transform='translate(128 78) scale(.95)'%3E%3Cuse href='%23c' transform='translate(60 36) scale(1.00) translate(-60 -36)' stroke='%23c5d9ee'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.83) translate(-60 -36)' stroke='%23d3e3f3'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.66) translate(-60 -36)' stroke='%23dde9f6'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.49) translate(-60 -36)' stroke='%23e8f0f9'/%3E%3C/g%3E%3Cpath d='M120 18c10-6 18 2 14 9M-4 100c10-6 18 2 14 9M236 100c-10-6-18 2-14 9' fill='none' stroke='%23d3e3f3' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");background-size:240px 150px}
+.band{height:14px;background-color:#16407a;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='75' viewBox='0 0 240 150'%3E%3Cdefs%3E%3Cpath id='c' d='M6 54C-1 40 13 30 25 34C27 18 47 10 61 20C71 8 95 12 99 30C113 28 123 40 115 50C113 58 105 60 99 58L13 58C9 58 7 56 6 54Z' fill='none' stroke-width='3' stroke-linecap='round'/%3E%3C/defs%3E%3Cg transform='translate(8 6) scale(.95)'%3E%3Cuse href='%23c' transform='translate(60 36) scale(1.00) translate(-60 -36)' stroke='%231f4e8c'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.83) translate(-60 -36)' stroke='%233a74b8'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.66) translate(-60 -36)' stroke='%237aa5d6'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.49) translate(-60 -36)' stroke='%23bcd4ee'/%3E%3C/g%3E%3Cg transform='translate(128 78) scale(.95)'%3E%3Cuse href='%23c' transform='translate(60 36) scale(1.00) translate(-60 -36)' stroke='%231f4e8c'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.83) translate(-60 -36)' stroke='%233a74b8'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.66) translate(-60 -36)' stroke='%237aa5d6'/%3E%3Cuse href='%23c' transform='translate(60 36) scale(0.49) translate(-60 -36)' stroke='%23bcd4ee'/%3E%3C/g%3E%3Cpath d='M120 18c10-6 18 2 14 9M-4 100c10-6 18 2 14 9M236 100c-10-6-18 2-14 9' fill='none' stroke='%233a74b8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");background-size:56px 35px;background-position:0 -9px;border-top:2px solid #e8c15a;border-bottom:2px solid #e8c15a}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+input,select,textarea{font-family:inherit;font-size:14px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+/* header */
+.top{background:#f7f7f9;border-bottom:1px solid var(--b);font-size:12px;color:var(--t2)}
+.top .wrap{display:flex;justify-content:space-between;height:32px;align-items:center}
+.top a{margin-left:16px;cursor:pointer}.top a:hover{color:var(--g)}
+header{background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+.main{display:flex;align-items:center;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;color:var(--g);cursor:pointer;white-space:nowrap}
+.logo i{font-style:normal;background:var(--g);color:#fff;width:34px;height:34px;border-radius:10px 10px 10px 2px;display:grid;place-items:center;font-size:18px}
+.catbtn{position:relative;padding:8px 10px;border-radius:8px;font-weight:600}
+.catbtn:hover{background:var(--gl);color:var(--g)}
+.catmenu{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--b);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);width:260px;padding:8px;z-index:60}
+.catbtn:hover .catmenu{display:block}
+.catmenu div{padding:9px 12px;border-radius:8px;font-weight:400;display:flex;gap:10px;cursor:pointer}
+.catmenu div:hover{background:var(--gl);color:var(--g)}
+.search{flex:1;display:flex;border:1px solid var(--b);border-radius:10px;overflow:hidden;background:#fff}
+.search:focus-within{border-color:var(--g)}
+.search input{flex:1;border:0;padding:10px 14px;outline:0}
+.search button{background:var(--g);color:#fff;padding:0 18px;font-size:16px}
+.icons{display:flex;gap:4px;align-items:center}
+.ib{position:relative;width:40px;height:40px;border-radius:10px;font-size:20px;display:grid;place-items:center}
+.ib:hover{background:var(--gl)}
+.ib b{position:absolute;top:2px;right:0;background:var(--r);color:#fff;font-size:10px;min-width:17px;height:17px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+.sep{width:1px;height:28px;background:var(--b);margin:0 8px}
+.btn{padding:9px 18px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--g);color:var(--g);background:#fff}
+.btn:hover{background:var(--gl)}
+.btn.p{background:var(--g);color:#fff}.btn.p:hover{background:var(--gd)}
+.btn.o{background:var(--o);border-color:var(--o);color:#fff}
+.btn.big{padding:12px 20px;width:100%;font-size:15px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.trend{padding:0 0 8px;font-size:12px;color:var(--t2);display:flex;gap:12px;overflow:hidden;white-space:nowrap}
+.trend a{cursor:pointer}.trend a:hover{color:var(--g)}
+/* hero */
+.hero{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:16px}
+.car{position:relative;border-radius:16px;overflow:hidden;height:280px}
+.slide{position:absolute;inset:0;padding:40px 48px;color:#fff;display:flex;flex-direction:column;justify-content:center;opacity:0;transition:opacity .6s}
+.slide.on{opacity:1}
+.slide h2{font-size:34px;line-height:1.15;max-width:420px;margin-bottom:10px}
+.slide p{font-size:16px;margin-bottom:18px;opacity:.95}
+.slide .btn{width:fit-content;border-color:#fff;background:#fff}
+.slide .em{position:absolute;right:48px;top:50%;transform:translateY(-50%);font-size:130px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.25))}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.dots i{width:8px;height:8px;border-radius:4px;background:rgba(255,255,255,.55);cursor:pointer}
+.dots i.on{width:22px;background:#fff}
+.side{display:grid;gap:12px}
+.side div{border-radius:16px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:center;cursor:pointer}
+.side b{font-size:18px}.side span{font-size:13px;opacity:.95;margin-top:4px}
+.perks{background:#fff;border-radius:14px;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);padding:14px}
+.perks div{display:flex;gap:10px;align-items:center;padding:0 10px;border-right:1px solid var(--b)}
+.perks div:last-child{border:0}.perks i{font-style:normal;font-size:26px}
+.perks b{display:block;font-size:13px}.perks span{font-size:12px;color:var(--t2)}
+/* sections */
+.sec{background:#fff;border-radius:14px;margin-top:16px;padding:18px}
+.sec h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sec h3 a{margin-left:auto;font-size:13px;color:var(--g);cursor:pointer;font-weight:600}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.cat{border:1px solid var(--b);border-radius:12px;padding:14px 6px;text-align:center;cursor:pointer;transition:.15s}
+.cat:hover{border-color:var(--g);background:var(--gl);transform:translateY(-2px)}
+.cat i{font-style:normal;font-size:30px;display:block;margin-bottom:6px}
+.cat span{font-size:12.5px;font-weight:600}
+.flash{background:linear-gradient(135deg,#ff6b00,#ff3d00);color:#fff}
+.flash h3{color:#fff}.flash h3 a{color:#fff}
+.cd{display:flex;gap:4px;align-items:center}
+.cd b{background:#fff;color:var(--r);padding:3px 7px;border-radius:6px;font-size:14px;min-width:28px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:12px}
+.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--b);cursor:pointer;transition:.18s;color:var(--t);display:flex;flex-direction:column;position:relative}
+.card:hover{box-shadow:0 6px 18px rgba(0,0,0,.14);transform:translateY(-3px)}
+.card .img{aspect-ratio:1;display:grid;place-items:center;font-size:76px}
+.card .in{padding:10px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card .nm{font-size:13.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
+.card .pr{font-weight:800;font-size:16px}
+.card .dc{font-size:12px;color:var(--t2)}.card .dc em{font-style:normal;background:#ffe0e0;color:var(--r);font-weight:700;padding:1px 5px;border-radius:4px;margin-right:4px}
+.card .dc s{color:#9aa1b1}
+.card .st{font-size:12px;color:var(--t2);display:flex;align-items:center;gap:4px}
+.card .mt{font-size:12px;color:var(--t2)}.card .mt .s{color:var(--y)}
+.bd{display:inline-grid;place-items:center;width:14px;height:14px;border-radius:50%;background:var(--g);color:#fff;font-size:9px}
+.bd.o{background:#7b3fe4}
+.qa{margin-top:auto;border:1px solid var(--g);color:var(--g);border-radius:8px;padding:7px;font-weight:700;font-size:13px;background:#fff}
+.qa:hover{background:var(--g);color:#fff}
+.heart{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;font-size:15px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.prog{height:14px;border-radius:7px;background:#ffd9c7;position:relative;overflow:hidden;color:#fff;font-size:10px;text-align:center;line-height:14px;font-weight:700}
+.prog i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#ff8a3d,#ff3d00);border-radius:7px}
+.prog span{position:relative}
+.more{text-align:center;margin-top:16px}
+/* list page */
+.layout{display:grid;grid-template-columns:240px 1fr;gap:16px;margin-top:16px}
+.filter{background:#fff;border-radius:14px;padding:16px;align-self:start;position:sticky;top:130px}
+.filter h4{margin:14px 0 8px;font-size:14px}.filter h4:first-child{margin-top:0}
+.filter label{display:flex;gap:8px;padding:4px 0;cursor:pointer;align-items:center}
+.filter input[type=number]{width:100%;padding:8px;border:1px solid var(--b);border-radius:8px}
+.bar{background:#fff;border-radius:14px;padding:12px 16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+select,.inp{padding:9px 10px;border:1px solid var(--b);border-radius:8px;background:#fff;outline:0}
+select:focus,.inp:focus{border-color:var(--g)}
+.empty{text-align:center;padding:60px 20px;background:#fff;border-radius:14px}
+.empty i{font-style:normal;font-size:70px;display:block;margin-bottom:10px}
+/* detail */
+.crumb{margin:16px 0 0;font-size:12.5px;color:var(--t2)}.crumb a{color:var(--g);cursor:pointer}
+.det{display:grid;grid-template-columns:400px 1fr 320px;gap:20px;background:#fff;border-radius:14px;padding:20px;margin-top:12px}
+.gal .big{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-size:180px}
+.gal .th{display:flex;gap:8px;margin-top:10px}
+.gal .th div{width:62px;height:62px;border-radius:10px;display:grid;place-items:center;font-size:32px;cursor:pointer;border:2px solid transparent}
+.gal .th div.on{border-color:var(--g)}
+.inf h1{font-size:20px;line-height:1.35;font-weight:600}
+.inf .sm{color:var(--t2);margin:8px 0;display:flex;gap:10px;flex-wrap:wrap;font-size:13px}
+.inf .big{font-size:32px;font-weight:800;margin:8px 0 2px}
+.chip{display:inline-block;padding:8px 14px;border:1px solid var(--b);border-radius:8px;margin:0 8px 8px 0;cursor:pointer;font-size:13px}
+.chip.on{border-color:var(--g);background:var(--gl);color:var(--g);font-weight:700}
+.tabs{border-bottom:1px solid var(--b);margin:18px 0 12px;display:flex}
+.tabs div{padding:10px 18px;border-bottom:3px solid var(--g);color:var(--g);font-weight:700}
+.buy{border:1px solid var(--b);border-radius:12px;padding:16px;align-self:start;position:sticky;top:130px}
+.buy h4{margin-bottom:12px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--b);border-radius:8px;overflow:hidden}
+.qty button{width:32px;height:32px;font-size:18px;color:var(--g);font-weight:700}
+.qty button:hover{background:var(--gl)}
+.qty span{min-width:38px;text-align:center;font-weight:600}
+.buy .row{display:flex;justify-content:space-between;align-items:center;margin:14px 0}
+.buy .row b{font-size:18px}
+.buy .btn{margin-bottom:8px}
+.storebox{display:flex;gap:12px;align-items:center;margin-top:14px;padding:14px;border:1px solid var(--b);border-radius:12px}
+.av{width:48px;height:48px;border-radius:50%;background:var(--gl);display:grid;place-items:center;font-size:24px}
+/* cart */
+.two{display:grid;grid-template-columns:1fr 340px;gap:16px;margin-top:16px;align-items:start}
+.box{background:#fff;border-radius:14px;padding:18px}
+.box h3{margin-bottom:12px;font-size:18px}
+.grp{border-top:8px solid var(--bg);padding:14px 0}
+.grp:first-of-type{border-top:0}
+.grp .sh{font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.it{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
+.it .th{width:76px;height:76px;border-radius:10px;display:grid;place-items:center;font-size:40px;flex-shrink:0}
+.it .d{flex:1}.it .d .n{line-height:1.35}.it .d .v{font-size:12px;color:var(--t2)}
+.it .p{font-weight:800;margin-top:4px}
+.it .ac{display:flex;gap:14px;align-items:center;margin-top:8px}
+.it .ac .x{font-size:18px;color:var(--t2)}.it .ac .x:hover{color:var(--r)}
+.chk{width:18px;height:18px;accent-color:var(--g);cursor:pointer}
+.sum .l{display:flex;justify-content:space-between;margin:10px 0;color:var(--t2)}
+.sum .l.t{color:var(--t);font-weight:800;font-size:16px;border-top:1px solid var(--b);padding-top:14px}
+.opt{border:1px solid var(--b);border-radius:10px;padding:12px;margin-bottom:8px;display:flex;gap:10px;align-items:center;cursor:pointer}
+.opt.on{border-color:var(--g);background:var(--gl)}
+.opt div{flex:1}.opt small{color:var(--t2);display:block}
+.fg{display:grid;gap:10px;grid-template-columns:1fr 1fr}.fg .inp{width:100%}.fg .full{grid-column:1/-1}
+.ord{border:1px solid var(--b);border-radius:12px;padding:16px;margin-bottom:12px}
+.ord .hd{display:flex;justify-content:space-between;margin-bottom:10px;font-size:13px;color:var(--t2);flex-wrap:wrap;gap:6px}
+.stt{padding:3px 10px;border-radius:6px;font-weight:700;font-size:12px;background:#fff3e0;color:#e65100}
+.stt.s1{background:#e3f2fd;color:#1565c0}.stt.s2{background:#ede7f6;color:#5e35b1}.stt.s3{background:var(--gl);color:var(--g)}
+.ok{text-align:center;padding:40px 20px}.ok i{font-style:normal;font-size:70px}
+/* modal & toast */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100;display:grid;place-items:center;padding:16px}
+.md{background:#fff;border-radius:16px;width:100%;max-width:400px;padding:26px;position:relative}
+.md h3{font-size:22px;margin-bottom:4px}.md p.s{color:var(--t2);margin-bottom:16px}
+.md .inp{width:100%;margin-bottom:10px;padding:12px}
+.md .x{position:absolute;top:12px;right:14px;font-size:22px;color:var(--t2)}
+.md .tg{display:flex;border-bottom:1px solid var(--b);margin-bottom:16px}
+.md .tg div{flex:1;text-align:center;padding:10px;cursor:pointer;color:var(--t2);font-weight:600}
+.md .tg div.on{color:var(--g);border-bottom:3px solid var(--g)}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:200;display:grid;gap:8px}
+#toast div{background:#212121;color:#fff;padding:12px 20px;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.3);animation:up .25s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+footer{background:#fff;margin-top:32px;border-top:1px solid var(--b);padding:32px 0 20px;color:var(--t2)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+footer h5{color:var(--t);margin-bottom:10px;font-size:14px}
+footer p{margin:6px 0;font-size:13px;cursor:pointer}footer p:hover{color:var(--g)}
+footer .cp{border-top:1px solid var(--b);margin-top:24px;padding-top:16px;font-size:12px;text-align:center}
+@media(max-width:900px){
+.hero,.det,.two,.layout{grid-template-columns:1fr}
+.side,.top,.trend,.sep,.catbtn,.filter{display:none}.layout .filter{display:none}
+.cats{grid-template-columns:repeat(3,1fr)}.perks{grid-template-columns:1fr 1fr;gap:10px}
+.slide{padding:24px}.slide h2{font-size:22px}.slide .em{font-size:70px;right:16px}.car{height:210px}
+.buy,.filter{position:static}footer .cols{grid-template-columns:1fr 1fr}
+.main{gap:8px}.logo span{display:none}.btn{padding:8px 12px}.gal .big{font-size:120px}
+.grid{grid-template-columns:repeat(2,1fr)}.card .img{font-size:58px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>📲 Sugeng rawuh ning Wonosobo! Undhuh aplikasi BlanjaKu, promone akeh</span><div><a>Perkara BlanjaKu</a><a>Mitra BlanjaKu</a><a>Wiwit Dodol</a><a>Promo</a><a>Pitulungan</a></div></div></div>
+<header><div class="wrap">
+ <div class="main">
+  <div class="logo" onclick="go('home')"><i>🛍</i><span>BlanjaKu</span></div>
+  <div class="catbtn">☰ Golongan<div class="catmenu" id="catmenu"></div></div>
+  <form class="search" onsubmit="doSearch(event)"><input id="q" placeholder="Goleti ning BlanjaKu" autocomplete="off"><button type="submit">🔍</button></form>
+  <div class="icons">
+   <button class="ib" onclick="go('wish')" title="Wishlist">♡<b id="wc" style="display:none"></b></button>
+   <button class="ib" onclick="go('cart')" title="Kranjang">🛒<b id="cc" style="display:none"></b></button>
+   <button class="ib" onclick="go('orders')" title="Pesenan">🧾</button>
+   <div class="sep"></div>
+   <div id="auth"></div>
+  </div>
+ </div>
+ <div class="trend" id="trend"></div>
+</div><div class="band"></div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">
+ <div class="cols">
+  <div><div class="logo" style="margin-bottom:10px"><i>🛍</i><span>BlanjaKu</span></div><p style="cursor:default">Pasar online nggo kabeh kebutuhanmu. Blanja aman, regane bersahabat, dikirim ning sa-Indonesia.</p></div>
+  <div><h5>BlanjaKu</h5><p>Perkara Kami</p><p>Karir</p><p>Blog</p><p>Kebijakan Privasi</p></div>
+  <div><h5>Tuku</h5><p>Carane Blanja</p><p>Pembayaran</p><p>Pangiriman</p><p>Mbalekna Barang</p></div>
+  <div><h5>Dodol</h5><p>Bukak Toko Gratis</p><p>Pusat Bakul</p><p>Iklan Toko</p><p>Sinau Dadi Bakul</p></div>
+ </div>
+ <div class="cp">© 2026 BlanjaKu. Situs demo — kabeh barang, toko, lan transaksi mung simulasi.</div>
+</div></footer>
+<div id="toast"></div>
+<div id="modal"></div>
+
+<script>
+/* ===== Data ===== */
+const CATS=[['Handphone & Tablet','📱'],['Komputer & Laptop','💻'],['Fashion Pria','👕'],['Fashion Wanita','👗'],['Elektronik','📺'],['Makanan & Minuman','🍜'],['Kesehatan & Kecantikan','💄'],['Rumah Tangga','🏠'],['Olahraga','⚽'],['Hobi & Mainan','🎮'],['Perlengkapan Bayi','🍼'],['Aksesori Otomotif','🏍️'],['Perkakas & Alat Teknik','🔧'],['Suku Cadang Motor','⚙️'],['Suku Cadang Mobil','🚗'],['Oleh-oleh Khas Wonosobo','🏔️']];
+const ST=[
+ {n:'Gadget Prima Official',c:'Jakarta Barat',b:'o'},{n:'Toko Sinar Jaya',c:'Surabaya',b:'p'},{n:'Fashion Nusantara',c:'Bandung',b:'p'},
+ {n:'Dapur Mama Rina',c:'Yogyakarta',b:''},{n:'Elektro Mart Official',c:'Tangerang',b:'o'},{n:'Sehat Cantik Store',c:'Semarang',b:'p'},
+ {n:'Rumah Asri',c:'Bekasi',b:''},{n:'Sport Station',c:'Medan',b:'p'},{n:'Mainan Ceria',c:'Malang',b:''},
+ {n:'Baby Happy Official',c:'Jakarta Selatan',b:'o'},{n:'Moto Garage',c:'Depok',b:'p'},
+ {n:'Teknik Mandiri Tools',c:'Jakarta Timur',b:'p'},{n:'Bengkel Jaya Part Official',c:'Bandung',b:'o'},{n:'Mobil Sparepart Center',c:'Surabaya',b:'o'},
+ {n:'Griya Perabot Lengkap',c:'Bekasi',b:'p'},{n:'Racing Part Motor',c:'Semarang',b:'p'},
+ {n:'Oleh-oleh Mbah Sri Dieng',c:'Dieng, Wonosobo',b:'p'},{n:'Carica Dieng Asli',c:'Dieng Wetan, Wonosobo',b:'p'},{n:'Kebun Teh Wonosobo Official',c:'Wonosobo',b:'o'},{n:'Batik Wonosobo Ayu',c:'Wonosobo',b:'p'}];
+const BGS=['#e3f2fd','#fce4ec','#fff8e1','#e8f5e9','#f3e5f5','#e0f7fa','#fff3e0','#ede7f6','#f1f8e9','#fbe9e7'];
+let PID=0;
+const P=(name,cat,price,disc,st,emoji,vars,desc,rating,sold,stock)=>({id:++PID,name,cat,price,disc,st,emoji,vars:vars||[],desc,rating,sold,stock:stock||100,bg:BGS[PID%BGS.length]});
+const PRODUCTS=[
+P('Smartphone Nova X5 8/256GB Layar AMOLED 120Hz Kamera 108MP',0,3299000,18,0,'📱',['Hitam','Biru','Hijau'],'Smartphone performa tinggi dengan layar AMOLED 6,7 inci 120Hz, kamera utama 108MP, baterai 5000mAh dan fast charging 67W. Garansi resmi 1 tahun.',4.9,3200,45),
+P('Smartphone Lite A12 4/64GB Baterai 5000mAh',0,1349000,10,0,'📱',['Abu-abu','Emas'],'HP terjangkau untuk kebutuhan harian. Layar 6,5 inci, baterai awet 2 hari pemakaian normal.',4.7,8700,120),
+P('Tablet Pad Pro 11 inci 8/128GB + Stylus',0,3899000,12,0,'📟',['Silver','Biru'],'Tablet untuk belajar dan bekerja dengan layar 11 inci 90Hz, 4 speaker, dan stylus magnetik.',4.8,1500,30),
+P('Earbuds Bluetooth ANC Wireless Sonic Buds 2',0,289000,40,0,'🎧',['Putih','Hitam'],'TWS dengan Active Noise Cancelling, bass dalam, baterai 30 jam dengan case.',4.7,12500,300),
+P('Powerbank 20000mAh Fast Charging 22.5W',0,239000,25,1,'🔋',['Hitam','Putih'],'Powerbank kapasitas besar, 2 port output + 1 port Type-C PD. Aman untuk dibawa naik pesawat.',4.8,9800,250),
+P('Smartwatch FitBand S7 Layar AMOLED Anti Air',0,499000,35,0,'⌚',['Hitam','Pink','Hijau'],'Pantau detak jantung, tidur, dan 100+ mode olahraga. Tahan air 5ATM, baterai 14 hari.',4.6,5400,180),
+P('Laptop Slim Aero 14 Intel i5 16GB 512GB SSD',1,8499000,8,4,'💻',['Silver','Abu-abu'],'Laptop tipis 1,3 kg dengan layar IPS 14 inci Full HD, cocok untuk kerja dan kuliah. Garansi resmi 2 tahun.',4.9,980,25),
+P('Laptop Gaming Titan G15 RTX 4050 16GB 1TB',1,14999000,5,4,'🖥️',['Hitam'],'Laptop gaming 15,6 inci 144Hz, prosesor generasi terbaru dengan sistem pendingin ganda dan keyboard RGB.',4.9,420,12),
+P('Mouse Wireless Silent Click 2.4GHz + Bluetooth',1,89000,30,1,'🖱️',['Hitam','Putih','Biru'],'Mouse nirkabel senyap, ergonomis, dapat tersambung ke 3 perangkat sekaligus.',4.8,21000,500),
+P('Keyboard Mekanikal Hot-Swap RGB 75% Blue Switch',1,459000,20,1,'⌨️',['Blue Switch','Red Switch','Brown Switch'],'Keyboard mekanikal kompak dengan lampu RGB, kabel Type-C, dan switch yang dapat diganti.',4.8,3300,90),
+P('Monitor 24 inch IPS 75Hz Full HD Bezel Tipis',1,1399000,15,4,'🖥️',['24 inch','27 inch'],'Monitor IPS dengan warna akurat, HDMI + VGA, cocok untuk kerja dan hiburan.',4.7,1900,60),
+P('Kaos Polos Katun Combed 30s Premium Unisex',2,59000,35,2,'👕',['Hitam - M','Hitam - L','Putih - M','Putih - L','Navy - L'],'Bahan katun combed 30s adem dan lembut, jahitan rapi, tidak mudah melar dan luntur.',4.8,45000,800),
+P('Kemeja Flannel Kotak Lengan Panjang Pria',2,149000,25,2,'👔',['M','L','XL'],'Kemeja flannel tebal dan nyaman untuk gaya kasual harian. Tersedia berbagai ukuran.',4.7,6700,200),
+P('Celana Chino Slim Fit Pria Stretch',2,179000,20,2,'👖',['30','32','34','36'],'Celana chino bahan stretch yang nyaman dipakai seharian, potongan slim fit modern.',4.7,8800,260),
+P('Sepatu Sneakers Pria Casual Ringan Anti Slip',2,229000,30,2,'👟',['40','41','42','43','44'],'Sneakers ringan dengan sol karet anti slip, nyaman untuk aktivitas harian.',4.6,15000,310),
+P('Dress Wanita Floral Korea Style Bahan Rayon',3,159000,28,2,'👗',['S','M','L'],'Dress motif bunga bahan rayon halus, jatuh dan adem. Cocok untuk acara santai maupun semi formal.',4.8,7200,150),
+P('Hijab Pashmina Ceruty Babydoll Premium',3,39000,22,2,'🧕',['Hitam','Cream','Dusty Pink','Mocca'],'Pashmina ceruty babydoll jatuh dan tidak menerawang, mudah dibentuk.',4.9,34000,900),
+P('Tas Selempang Wanita Mini Kulit Sintetis',3,129000,32,2,'👜',['Hitam','Coklat','Cream'],'Tas mini elegan dengan banyak slot, tali panjang dapat dilepas.',4.7,9100,140),
+P('Smart TV LED 43 inch Full HD Android Digital',4,2799000,14,4,'📺',['43 inch','50 inch'],'Smart TV dengan Wi-Fi, YouTube, Netflix, dan tuner digital. Garansi resmi 1 tahun.',4.8,2100,40),
+P('Rice Cooker Digital 1,8L Multifungsi 8 in 1',4,429000,22,4,'🍚',['Putih','Hitam'],'Memasak nasi, bubur, kukus, hingga kue. Lapisan anti lengket, layar sentuh digital.',4.8,5600,110),
+P('Air Fryer 5L Tanpa Minyak Digital Touchscreen',4,579000,38,4,'🍟',['Hitam'],'Masak gorengan lebih sehat tanpa minyak. 8 menu otomatis dan timer digital.',4.8,7800,95),
+P('Kipas Angin Berdiri Remote 16 inch 3 Kecepatan',4,349000,15,4,'🌀',['Putih'],'Kipas stand dengan remote, motor hemat listrik dan senyap.',4.6,3400,70),
+P('Kopi Arabika Gayo 1kg Roasted Bean Fresh',5,189000,15,3,'☕',['Medium Roast','Dark Roast'],'Biji kopi arabika pilihan dari dataran tinggi Gayo, dipanggang segera setelah dipesan.',4.9,6200,200),
+P('Keripik Singkong Pedas Daun Jeruk 500gr',5,32000,10,3,'🥔',['Level 1','Level 3','Level 5'],'Renyah, gurih, dan pedas nendang. Dibuat dari singkong pilihan tanpa pengawet.',4.8,28000,600),
+P('Madu Hutan Asli Murni 650ml',5,119000,20,3,'🍯',['650ml'],'Madu hutan asli tanpa campuran gula, dipanen langsung dari peternak lebah lokal.',4.9,9300,160),
+P('Mie Instan Goreng Spesial Dus isi 40 pcs',5,119000,12,3,'🍜',['Original','Pedas'],'Mie goreng favorit keluarga, hemat dalam kemasan dus.',4.9,52000,400),
+P('Serum Vitamin C 10% Mencerahkan Wajah 20ml',6,89000,30,5,'🧴',['20ml'],'Serum ringan untuk membantu mencerahkan dan meratakan warna kulit. Aman untuk kulit sensitif.',4.8,40000,500),
+P('Sunscreen SPF 50 PA++++ No White Cast 50ml',6,79000,25,5,'☀️',['50ml'],'Tabir surya ringan, cepat meresap, tanpa white cast, nyaman di bawah makeup.',4.8,36000,450),
+P('Lipstik Matte Velvet Tahan 12 Jam',6,59000,20,5,'💄',['Nude','Rose','Merah Bata','Plum'],'Warna pekat, tekstur ringan, tidak membuat bibir kering.',4.7,25000,380),
+P('Vitamin C + Zinc 1000mg Isi 30 Tablet',6,69000,18,5,'💊',['30 tablet'],'Suplemen untuk membantu menjaga daya tahan tubuh sehari-hari.',4.9,15800,320),
+P('Set Panci Anti Lengket 7 Pcs Granit',7,399000,40,6,'🍳',['Hitam','Merah'],'Set peralatan masak lapis granit anti lengket, aman untuk semua jenis kompor.',4.7,4200,85),
+P('Sprei Set King Size Microfiber 180x200',7,189000,30,6,'🛏️',['Abu-abu','Biru','Cream'],'Bahan microfiber halus dan adem, warna tidak mudah pudar.',4.8,11500,210),
+P('Lampu LED Bohlam 15W Hemat Energi Isi 6',7,89000,20,6,'💡',['Putih','Kuning'],'Terang, awet 15.000 jam, hemat listrik hingga 80%.',4.8,22000,400),
+P('Matras Yoga Anti Slip 8mm + Tas',8,129000,28,7,'🧘',['Ungu','Hijau','Biru'],'Matras tebal anti slip, nyaman untuk yoga, pilates, dan senam di rumah.',4.8,8900,170),
+P('Dumbbell Set Adjustable 20kg + Barbel',8,449000,22,7,'🏋️',['20 kg'],'Dumbbell set serbaguna, mudah disesuaikan beratnya untuk latihan di rumah.',4.7,2600,60),
+P('Sepeda Lipat 20 inch Shimano 7 Speed',8,2799000,10,7,'🚲',['Hitam','Merah'],'Frame alumunium ringan, mudah dilipat dan dibawa ke mana saja.',4.8,740,18),
+P('Action Figure Robot Transformasi Premium',9,189000,30,8,'🤖',['Merah','Biru'],'Robot yang bisa berubah bentuk menjadi kendaraan, detail halus dan sendi bergerak.',4.8,4300,95),
+P('Puzzle Kayu Edukasi Anak 100 Pcs',9,69000,15,8,'🧩',['Hewan','Dunia'],'Mainan edukasi pengasah logika dan motorik anak. Bahan kayu aman.',4.9,6100,140),
+P('Gamepad Wireless Bluetooth PC/Android/iOS',9,299000,25,0,'🎮',['Hitam','Putih'],'Gamepad nirkabel dengan getaran, baterai 20 jam, kompatibel banyak perangkat.',4.7,3900,120),
+P('Popok Bayi Pants Ukuran L Isi 54 Pcs',10,189000,18,9,'👶',['M','L','XL'],'Lembut, daya serap tinggi, dan bebas bocor hingga 12 jam.',4.9,31000,500),
+P('Botol Susu Bayi Anti Kolik 240ml Isi 2',10,129000,22,9,'🍼',['240ml'],'Botol anti kolik BPA free dengan dot silikon lembut.',4.8,12400,230),
+P('Stroller Bayi Lipat Ringan Reclining',10,899000,20,9,'🛒',['Biru','Abu-abu'],'Kereta dorong lipat 1 tangan, sandaran dapat diatur, roda peredam kejut.',4.7,860,35),
+P('Helm Full Face Double Visor SNI',11,329000,24,10,'🪖',['Hitam Doff','Putih'],'Helm SNI double visor anti gores dan busa yang bisa dilepas.',4.8,6100,110),
+P('Oli Mesin Motor Matic 0,8L Synthetic',11,59000,10,10,'🛢️',['0,8L'],'Oli sintetis untuk performa mesin optimal dan lebih irit bahan bakar.',4.9,48000,600),
+P('Jas Hujan Setelan Karet Tebal Anti Bocor',11,79000,18,10,'🧥',['L','XL','XXL'],'Jas hujan celana dan jaket, jahitan press anti bocor.',4.7,14200,260),
+/* Rumah tangga tambahan */
+P('Sapu Lantai + Pengki Set Gagang Stainless',7,45000,20,14,'🧹',['Biru','Hijau'],'Set sapu dan pengki dengan gagang stainless anti karat, bulu sapu lembut menjangkau sudut ruangan.',4.7,18500,400),
+P('Ember Plastik Tebal 20 Liter + Tutup',7,35000,15,14,'🪣',['Hitam','Biru','Merah'],'Ember tebal tahan banting, cocok untuk mengepel, mencuci, dan menampung air.',4.8,26000,500),
+P('Rak Sepatu Susun 4 Tingkat Anti Karat',7,119000,25,14,'🗄️',['Hitam','Putih'],'Rak serbaguna mudah dirakit tanpa alat, kuat menahan hingga 20 pasang sepatu.',4.7,7400,150),
+P('Dispenser Galon Bawah Hot & Cool Hemat Listrik',7,1149000,20,4,'🚰',['Putih','Hitam'],'Galon di bagian bawah sehingga mudah diganti, 3 pilihan suhu air panas, normal, dan dingin.',4.8,2800,55),
+P('Setrika Uap Spray 1200W Lapisan Keramik',7,229000,24,4,'♨️',['Biru','Putih'],'Pelat keramik anti lengket, fitur semprot dan uap untuk baju lebih rapi.',4.7,6700,130),
+P('Blender Multifungsi 2 Liter 4 Mata Pisau Stainless',7,299000,28,4,'🥤',['Hitam','Merah'],'Blender tangguh untuk jus, bumbu, dan smoothie. Gelas anti pecah, motor kuat.',4.8,9100,100),
+P('Lemari Plastik Pakaian 5 Susun Anti Rayap',7,549000,22,14,'🚪',['Biru Muda','Pink','Abu-abu'],'Lemari plastik kokoh dengan pintu rapat, aman dari rayap dan lembap.',4.6,3600,48),
+P('Tempat Sampah Injak Stainless 12 Liter Soft Close',7,139000,26,14,'🗑️',['12 Liter','20 Liter'],'Penutup soft close tanpa suara, ember dalam mudah dilepas untuk dibersihkan.',4.8,8300,170),
+P('Gantungan Baju Stainless Standing Hanger Roda',7,159000,30,14,'🧥',['Putih','Hitam'],'Gantungan baju kuat dengan roda, tinggi dapat diatur dan dilengkapi rak bawah.',4.6,5200,90),
+/* Perkakas */
+P('Set Obeng 32 in 1 Magnetik Presisi + Tas',12,89000,35,11,'🪛',['32 in 1'],'Set obeng bit magnetik lengkap untuk servis HP, laptop, jam, dan peralatan rumah. Bahan CR-V keras dan awet.',4.9,24000,350),
+P('Obeng Ketok Set 6 Pcs Plus Minus Besi Tembus',12,69000,25,11,'🪛',['6 Pcs','9 Pcs'],'Ujung magnetik, batang besi tembus yang bisa diketok, gagang anti slip untuk kerja bengkel.',4.8,12800,260),
+P('Kunci Inggris 10 inch Chrome Vanadium',12,79000,30,11,'🔧',['8 inch','10 inch','12 inch'],'Kunci inggris adjustable berbahan chrome vanadium, rahang presisi, tahan karat, gagang nyaman.',4.8,17400,300),
+P('Kunci Pas Ring Set 14 Pcs 8-24mm',12,299000,28,11,'🔧',['14 Pcs','8 Pcs'],'Satu set kunci kombinasi ring dan pas ukuran 8 sampai 24 mm, lengkap dengan tas kain.',4.9,9600,180),
+P('Kunci Sok Set 46 Pcs 1/4 & 3/8 inch + Ratchet',12,349000,32,11,'🧰',['46 Pcs','108 Pcs'],'Set kunci sok lengkap untuk motor dan mobil. Ratchet 72 gigi, besi chrome vanadium dengan box keras.',4.9,15200,140),
+P('Kunci L Hex Set 9 Pcs Panjang Bola',12,39000,20,11,'🔩',['Metrik','Inch'],'Kunci L set 9 ukuran dengan ujung bola agar bisa memutar dari sudut miring.',4.8,19000,420),
+P('Tang Kombinasi 8 inch + Tang Potong + Tang Lancip',12,129000,26,11,'🛠️',['Set 3 Pcs'],'Set 3 tang serbaguna untuk memotong, menjepit, dan memuntir kabel atau besi.',4.8,13100,190),
+P('Palu Besi Gagang Fiber 500gr Anti Getar',12,59000,15,11,'🔨',['500gr','800gr'],'Palu kepala baja tempa dengan gagang fiber peredam getaran, kuat dan ringan.',4.7,6300,210),
+P('Bor Tangan Listrik 13mm 650W + Mata Bor Set',12,389000,24,4,'🔌',['650W','800W'],'Bor listrik variabel speed, forward-reverse. Dibekali 13 mata bor untuk kayu, besi, dan tembok.',4.8,5400,75),
+P('Bor Baterai Cordless 12V Li-ion + 2 Baterai',12,499000,30,4,'🔋',['12V','21V'],'Bor cordless praktis untuk pemasangan rak, furnitur, dan perbaikan rumah. Charger cepat 1 jam.',4.8,7100,88),
+P('Gergaji Besi Frame Adjustable + 5 Mata Gergaji',12,65000,18,11,'🪚',['12 inch'],'Frame kokoh yang dapat diatur, cocok untuk memotong pipa, besi, dan PVC.',4.7,4900,170),
+P('Meteran Gulung 5 Meter Auto Lock Anti Patah',12,29000,10,11,'📏',['3 Meter','5 Meter','7,5 Meter'],'Pita baja skala jelas dengan kunci otomatis, casing anti benturan.',4.9,38000,600),
+P('Toolbox Plastik 17 inch Susun Tebal 3 Tingkat',12,119000,28,11,'🧰',['17 inch','19 inch'],'Kotak perkakas dengan sekat dalam dan kunci pengaman. Ideal untuk bengkel dan rumah.',4.7,7800,95),
+P('Multimeter Digital Auto Range AC/DC True RMS',12,179000,30,4,'📟',['Hitam'],'Alat ukur tegangan, arus, resistansi, kapasitansi, dan dioda. Layar backlight dan buzzer kontinuitas.',4.8,6500,120),
+P('Dongkrak Buaya Hidrolik 2 Ton Portable',12,449000,20,13,'🏗️',['2 Ton','3 Ton'],'Dongkrak hidrolik untuk ganti ban dan servis kolong mobil. Pengaman tahan beban dan roda lincah.',4.8,2700,50),
+P('Kompresor Angin Portable 12V Digital Pompa Ban',12,259000,28,13,'💨',['12V Mobil'],'Pompa ban otomatis berlayar digital, berhenti sendiri saat tekanan tercapai. Kabel pemantik 3 meter.',4.8,10200,150),
+/* Suku cadang motor */
+P('Kampas Rem Depan Motor Matic Original Cakram',13,38000,15,15,'🛞',['Honda Beat','Honda Vario 125','Yamaha NMAX','Yamaha Mio','Honda Scoopy'],'Kampas rem cakram depan daya cengkeram stabil, minim bunyi, tahan lama. Pilih sesuai tipe motor.',4.8,34000,700),
+P('Busi Iridium Motor 1 Pcs Racing Pengapian Stabil',13,59000,20,12,'⚡',['Standar','Racing'],'Busi iridium untuk pengapian optimal, mesin lebih responsif, dan hemat bahan bakar.',4.9,28000,800),
+P('Filter Udara Motor Matic Elemen Pengganti',13,35000,12,12,'🌫️',['Honda Beat','Honda Vario 150','Yamaha Aerox','Yamaha NMAX','Suzuki Satria'],'Elemen filter udara ukuran pas dan menyaring debu lebih baik untuk mesin awet.',4.8,19000,430),
+P('Gear Set Rantai Motor 428H + Gir Depan Belakang',13,179000,18,15,'⛓️',['Honda Supra X','Honda Revo','Yamaha Jupiter','Honda CB150R','Kawasaki Ninja 250'],'Satu set rantai dan gir baja karbon, awet dan senyap. Pilih tipe motor sesuai yang digunakan.',4.8,8700,160),
+P('Ban Luar Tubeless Motor Matic 80/90-14',13,185000,10,12,'🛞',['80/90-14','90/90-14','100/80-14','120/70-13'],'Ban tubeless cengkeram baik di jalan kering maupun basah, pola tapak kuat.',4.8,11500,220),
+P('Aki Motor MF 12V 5Ah Maintenance Free',13,179000,15,12,'🔋',['Aki 3Ah','Aki 5Ah','Aki 7Ah'],'Aki kering bebas perawatan, arus start kuat, cocok untuk motor matic dan bebek.',4.8,12700,300),
+P('Lampu LED Headlamp Motor H4 Super Terang 6000K',13,99000,28,15,'💡',['H4 Putih','H6','HS1','T19'],'Lampu LED terang cahaya putih, hemat daya, pemasangan plug and play tanpa potong kabel.',4.7,14900,420),
+P('Kampas Kopling Set Motor Bebek Kualitas Tinggi',13,79000,15,12,'⚙️',['Honda Supra','Honda Revo','Yamaha Jupiter Z'],'Kampas kopling tahan panas dengan gesekan lembut dan tidak mudah selip.',4.8,6300,190),
+P('V-Belt Motor Matic Original + Roller Set',13,125000,18,15,'🔗',['Honda Beat','Honda Vario','Yamaha NMAX','Yamaha Mio'],'Satu set V-belt dan roller untuk CVT, tarikan halus dan awet.',4.8,9400,230),
+P('Shockbreaker Belakang Motor Matic Gas Tabung',13,289000,22,15,'🔧',['Honda Beat','Honda Vario','Yamaha NMAX','Yamaha Aerox'],'Shockbreaker tabung gas stabil di tikungan dan nyaman di jalan rusak. Isi sepasang.',4.8,4700,75),
+P('Spion Motor Universal Lipat Bulat Chrome Sepasang',13,59000,20,15,'🪞',['Standar','Retro Bulat'],'Spion kaca besar anti silau, braket dapat diatur, cocok untuk berbagai motor.',4.7,16400,350),
+P('Oli Gardan Matic 120ml Isi 3 Botol',13,29000,8,12,'🛢️',['120ml x3'],'Oli gardan untuk menjaga transmisi akhir tetap halus dan awet.',4.9,41000,500),
+/* Suku cadang mobil */
+P('Filter Oli Mobil Original Kijang Avanza Xenia Brio',14,45000,10,13,'🛢️',['Avanza / Xenia','Brio / Mobilio','Innova / Fortuner','Ertiga','Rush / Terios'],'Filter oli penyaring kotoran lebih halus untuk melindungi mesin. Pilih sesuai tipe mobil.',4.8,22000,600),
+P('Kampas Rem Depan Mobil Set Keramik Anti Bunyi',14,189000,18,13,'🛑',['Avanza / Xenia','Brio / Jazz','Innova','Ertiga','Agya / Ayla'],'Kampas rem keramik minim debu, tidak berisik, dan cengkeram kuat. Isi 1 set kiri dan kanan.',4.8,10800,170),
+P('Busi Mobil Iridium 4 Pcs NGK Style Pengapian Sempurna',14,319000,20,13,'⚡',['Avanza / Xenia','Brio / Jazz','Innova','Ertiga','Rush / Terios'],'Busi iridium tahan 100.000 km, lebih irit dan tarikan halus. Isi 4 pcs.',4.9,8200,150),
+P('Aki Mobil MF 12V 45Ah Maintenance Free',14,889000,12,13,'🔋',['45Ah','55Ah','65Ah','80Ah'],'Aki kering bebas perawatan, tahan getaran, daya start kuat sehingga mesin mudah hidup.',4.8,6100,60),
+P('Wiper Mobil Frameless Silikon 2 Pcs 16-26 inch',14,79000,25,13,'🌧️',['14 + 24 inch','16 + 26 inch','18 + 18 inch'],'Wiper frameless silikon senyap, sapuan bersih di hujan lebat. Mudah dipasang.',4.8,15800,300),
+P('Filter Udara Mobil + Filter AC Kabin Set',14,129000,15,13,'🌬️',['Avanza / Xenia','Brio / Mobilio','Innova','Ertiga','Agya / Ayla'],'Satu set filter udara dan filter AC untuk sirkulasi udara bersih dan performa mesin optimal.',4.7,7300,140),
+P('Lampu LED Mobil H4 Turbo Super Putih 2 Pcs',14,199000,32,13,'💡',['H4','H11','HB3','H7'],'Lampu LED headlamp 8000 lumen dengan fan pendingin. Isi 2 pcs, pasang langsung.',4.7,12400,260),
+P('Shockbreaker Depan Mobil Gas Oil Original Isi 2',14,899000,15,13,'🔧',['Avanza / Xenia','Brio','Innova','Ertiga'],'Shock depan stabil dan nyaman untuk jalan kota dan luar kota, sepasang kiri dan kanan.',4.8,2400,40),
+P('Radiator Coolant Merah 4 Liter Siap Pakai',14,119000,10,13,'🧪',['Merah 4L','Hijau 4L'],'Cairan pendingin mesin anti karat dan anti beku. Menjaga suhu mesin tetap stabil.',4.9,13900,300),
+P('Timing Belt Kit + Tensioner Mobil Original',14,689000,12,13,'⚙️',['Avanza 1.3','Xenia 1.3','Innova Diesel','Ertiga'],'Satu set belt dan tensioner untuk menjaga sinkronisasi mesin. Ganti sesuai jadwal service.',4.8,1900,35),
+P('Karet Pintu Mobil Universal Rubber Seal 4 Meter',14,89000,20,13,'🚗',['4 Meter','6 Meter'],'Karet seal pintu mobil anti bising dan kedap air, mudah dipasang tanpa lem.',4.7,5500,120),
+P('Ban Mobil Radial Tubeless 185/65 R15',14,865000,10,13,'🛞',['185/65 R15','195/65 R15','205/65 R16'],'Ban radial senyap dan tahan aus dengan cengkeraman prima di jalan basah.',4.8,3200,56),
+P('Manisan Carica Dieng Asli Kemasan Cup Isi 12',15,95000,10,17,'🍈',['Isi 12','Isi 24'],'Carica asli kebon Dieng dimanis ing sirup alami, seger lan gurih. Oleh-oleh wajib saka Wonosobo.',4.9,18400,300),
+P('Sirup Carica Dieng Botol 600ml Tanpa Pengawet',15,48000,12,17,'🧃',['600ml','Isi 2 Botol'],'Sirup carica seger, disajikan dingin utawa dicampur es. Dibuat saka carica pilihan Dieng.',4.8,9300,220),
+P('Minuman Herbal Purwaceng Dieng Isi 10 Sachet',15,79000,15,16,'🌿',['Isi 10','Isi 20'],'Minuman herbal tradisional khas Dieng saka tanduran purwaceng. Diseduh anget, rasane khas.',4.7,6700,150),
+P('Mie Ongklok Wonosobo Paket Bumbu Kuah Kacang Isi 5',15,52000,10,16,'🍜',['Isi 5','Isi 10'],'Paket mie ongklok khas Wonosobo lengkap karo bumbu kuah kental lan sate sapi. Siap dimasak ning umah.',4.9,12700,260),
+P('Keripik Tempe Kemul Wonosobo Renyah 250gr',15,28000,8,16,'🍘',['Original','Pedas Daun Jeruk'],'Tempe kemul digoreng tipis, renyah lan gurih. Cocog nggo camilan karo kopi utawa teh anget.',4.8,21000,420),
+P('Kopi Arabika Dieng Wonosobo Biji Roasted 250gr',15,72000,15,16,'☕',['Biji','Bubuk Halus','Bubuk Kasar'],'Kopi arabika saka lereng Dieng, aroma wangi lan rasa asem seger. Dipanggang fresh sawise dipesen.',4.9,8800,180),
+P('Teh Hitam Pegunungan Wonosobo Daun Kering 100gr',15,24000,10,18,'🍵',['100gr','Isi 3 Pack'],'Teh hitam saka kebon teh pegunungan Wonosobo, wangi lan sepet pas. Cocog nggo ngobrol bareng keluarga.',4.8,14500,360),
+P('Keripik Jamur Tiram Wonosobo Gurih Renyah 250gr',15,29000,10,16,'🍄',['Original','Balado','Barbeque'],'Jamur tiram segar saka Wonosobo digoreng renyah, bumbu meresap tur ora keras.',4.8,16900,380),
+P('Kentang Dieng Super Segar 1kg Siap Masak',15,32000,8,17,'🥔',['1kg','3kg','5kg'],'Kentang Dieng ukuran pilihan, pulen lan manis alami. Cocog digoreng, direbus, utawa dibuat perkedel.',4.8,13200,500),
+P('Kain Batik Wonosobo Motif Dieng Cap 2 Meter',15,185000,20,19,'🧵',['Biru Dieng','Cokelat Soga','Hijau Lumut'],'Batik motif khas Wonosobo bahan katun primisima, adem lan alus. Cocog nggo seragam utawa acara resmi.',4.9,2300,70),
+P('Kemeja Batik Pria Wonosobo Lengan Panjang Slimfit',15,175000,18,19,'👔',['M','L','XL','XXL'],'Kemeja batik motif khas Wonosobo, jahitan rapi lan nyaman dienggo kondangan utawa kerja.',4.8,1800,95),
+P('Kacang Dieng Gurih Renyah 500gr',15,36000,10,16,'🥜',['Original','Bawang'],'Kacang sangrai khas Dieng, gurih lan renyah. Nggo camilan utawa oleh-oleh.',4.8,11800,300),
+];
+const SHIP={reg:['Reguler','2–4 dina',9000],cargo:['Hemat Kargo','4–7 dina',5000],same:['Sameday','Teka dina kiye',25000]};
+const PAY=[['bca','Transfer Bank BCA','🏦'],['mandiri','Transfer Bank Mandiri','🏦'],['bri','Transfer Bank BRI','🏦'],['gopay','GoPay','💚'],['dana','DANA','💙'],['qris','QRIS','🔳'],['cod','Bayar di Tempat (COD)','💵']];
+const STAT=['Ngenteni Pembayaran','Diproses Bakul','Lagi Dikirim','Rampung'];
+const BANNERS=[
+ {bg:'linear-gradient(120deg,#0b9f63,#37c98f)',h:'Gajian Irit! Diskon nganti 50%',p:'Nganggo kode HEMAT10 oleh potongan tambahan',e:'🛍️',q:'',c:''},
+ {bg:'linear-gradient(120deg,#ff6b00,#ffa24d)',h:'Gratis Ongkir Sa-Indonesia',p:'Nganggo kode ONGKIR pas mayar',e:'🚚',q:'',c:''},
+ {bg:'linear-gradient(120deg,#5e35b1,#9575cd)',h:'Gadget Impen Nyicil 0%',p:'Smartphone, laptop &amp; tablet resmi ana garansine',e:'📱',q:'',c:0},
+ {bg:'linear-gradient(120deg,#1b5e20,#43a047)',h:'Sugeng Rawuh ning Wonosobo!',p:'Carica, purwaceng, mie ongklok lan batik khas Wonosobo',e:'🏔️',q:'',c:15},
+ {bg:'linear-gradient(120deg,#263238,#546e7a)',h:'Bengkel Online: Sparepart lan Perkakas',p:'Suku cadang motor, mobil, kunci, karo obeng lengkap',e:'🔧',q:'',c:13},
+];
+
+/* ===== State ===== */
+const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem('bk_'+k));return v==null?d:v}catch(e){return d}};
+const S={view:'home',q:'',cat:'',sort:'rel',min:'',max:'',rate:false,off:false,pid:null,sel:null,co:null,done:null,
+ cart:load('cart',[]),wish:load('wish',[]),orders:load('orders',[]),user:load('user',null),addr:load('addr',{nama:'',hp:'',alamat:'',kota:''})};
+const save=k=>{try{localStorage.setItem('bk_'+k,JSON.stringify(S[k]))}catch(e){}};
+const $=id=>document.getElementById(id);
+const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const prod=id=>PRODUCTS.find(p=>p.id===id);
+const price=p=>Math.round(p.price*(100-p.disc)/100);
+const sold=n=>n>=1000?(n>=10000?Math.floor(n/1000)+' rb+':(Math.floor(n/100)/10).toString().replace('.',',')+' rb+'):n+'';
+function toast(m){const d=document.createElement('div');d.textContent=m;$('toast').appendChild(d);setTimeout(()=>d.remove(),2400)}
+function go(v,o){Object.assign(S,{view:v},o||{});render();scrollTo({top:0})}
+
+/* ===== Components ===== */
+function card(p,flash){
+ const h=S.wish.includes(p.id);
+ const left=Math.min(95,Math.max(25,100-Math.floor(p.sold/ (p.sold/70+1)) %70));
+ return `<div class="card" onclick="openProduct(${p.id})">
+ <button class="heart" onclick="event.stopPropagation();toggleWish(${p.id})" style="color:${h?'#e53935':'#888'}">${h?'♥':'♡'}</button>
+ <div class="img" style="background:${p.bg}">${p.emoji}</div>
+ <div class="in"><div class="nm">${esc(p.name)}</div><div class="pr">${rp(price(p))}</div>
+ ${p.disc?`<div class="dc"><em>${p.disc}%</em><s>${rp(p.price)}</s></div>`:''}
+ <div class="st">${ST[p.st].b?`<span class="bd ${ST[p.st].b==='o'?'o':''}">✓</span>`:''}${ST[p.st].c}</div>
+ <div class="mt"><span class="s">★</span> ${p.rating} &nbsp;•&nbsp; Wis payu ${sold(p.sold)}</div>
+ ${flash?`<div class="prog"><i style="width:${left}%"></i><span>Arep entek</span></div>`:''}
+ <button class="qa" onclick="event.stopPropagation();quickAdd(${p.id})">+ Kranjang</button>
+ </div></div>`}
+function quickAdd(id){const p=prod(id);if(p.vars.length>1){toast('Pilih varian/tipe disit ya');openProduct(id);return}addCart(id,p.vars[0]||'',1,true)}
+
+function renderAuth(){
+ $('auth').innerHTML=S.user?`<button class="btn" onclick="logout()" title="Metu">👤 ${esc(S.user.name.split(' ')[0])}</button>`:
+ `<button class="btn" onclick="authModal('in')">Mlebu</button> <button class="btn p" onclick="authModal('up')">Ndaftar</button>`;
+}
+function renderBadges(){
+ const c=S.cart.reduce((a,i)=>a+i.qty,0);
+ $('cc').style.display=c?'grid':'none';$('cc').textContent=c;
+ $('wc').style.display=S.wish.length?'grid':'none';$('wc').textContent=S.wish.length;
+}
+
+/* ===== Views ===== */
+const V={};
+V.home=()=>{
+ const flash=PRODUCTS.filter(p=>p.disc>=30).slice(0,6);
+ const rec=PRODUCTS.slice().sort((a,b)=>b.sold*b.rating-a.sold*a.rating);
+ return `
+ <div class="hero"><div class="car" id="car">${BANNERS.map((b,i)=>`<div class="slide ${i?'':'on'}" style="background:${b.bg}"><h2>${b.h}</h2><p>${b.p}</p><button class="btn" onclick="${b.c===''?`go('list',{q:'',cat:'',sort:'sold'})`:`go('list',{q:'',cat:${b.c}})`}">Blanja Saiki</button><div class="em">${b.e}</div></div>`).join('')}
+  <div class="dots">${BANNERS.map((_,i)=>`<i class="${i?'':'on'}" onclick="slide(${i})"></i>`).join('')}</div></div>
+  <div class="side"><div style="background:linear-gradient(120deg,#ff3d71,#ff8aa8)" onclick="go('list',{cat:3,q:''})"><b>Fashion Wanita</b><span>Koleksi paling anyar wiwit Rp39rb</span></div>
+  <div style="background:linear-gradient(120deg,#0091ea,#4fc3f7)" onclick="go('list',{cat:1,q:''})"><b>Laptop lan Aksesori</b><span>Nyambut gawe lan kuliah dadi lancar</span></div></div></div>
+ <div class="perks"><div><i>🚚</i><p><b>Gratis Ongkir</b><span>Nganggo kode ONGKIR</span></p></div><div><i>🛡️</i><p><b>Blanja Aman</b><span>Duit bali yen gagal</span></p></div><div><i>💳</i><p><b>Akeh Cara Mayar</b><span>Bank, e-wallet, COD</span></p></div><div><i>🏷️</i><p><b>Regane Murah</b><span>Diskon saben dina</span></p></div></div>
+ <div class="sec"><h3>Golongan Pilihan</h3><div class="cats">${CATS.map((c,i)=>`<div class="cat" onclick="go('list',{cat:${i},q:''})"><i>${c[1]}</i><span>${c[0]}</span></div>`).join('')}</div></div>
+ <div class="sec flash"><h3>⚡ Kilat Dina Kiye <span class="cd" id="cd"><b>00</b>:<b>00</b>:<b>00</b></span><a onclick="go('list',{q:'',cat:'',sort:'disc'})">Deleng Kabeh ›</a></h3><div class="grid">${flash.map(p=>card(p,true)).join('')}</div></div>
+ <div class="sec"><h3>🏔️ Khas Wonosobo<a onclick="go('list',{q:'',cat:15})">Deleng Kabeh ›</a></h3><div class="grid">${PRODUCTS.filter(p=>p.cat===15).slice(0,6).map(p=>card(p)).join('')}</div></div>
+ <div class="sec"><h3>🔧 Perkakas lan Alat Teknik<a onclick="go('list',{q:'',cat:12})">Deleng Kabeh ›</a></h3><div class="grid">${PRODUCTS.filter(p=>p.cat===12).slice(0,6).map(p=>card(p)).join('')}</div></div>
+ <div class="sec"><h3>🏍️ Suku Cadang Motor<a onclick="go('list',{q:'',cat:13})">Deleng Kabeh ›</a></h3><div class="grid">${PRODUCTS.filter(p=>p.cat===13).slice(0,6).map(p=>card(p)).join('')}</div></div>
+ <div class="sec"><h3>🚗 Suku Cadang Mobil<a onclick="go('list',{q:'',cat:14})">Deleng Kabeh ›</a></h3><div class="grid">${PRODUCTS.filter(p=>p.cat===14).slice(0,6).map(p=>card(p)).join('')}</div></div>
+ <div class="sec"><h3>🏠 Perabot lan Kebutuhan Umah<a onclick="go('list',{q:'',cat:7})">Deleng Kabeh ›</a></h3><div class="grid">${PRODUCTS.filter(p=>p.cat===7).slice(0,6).map(p=>card(p)).join('')}</div></div>
+ <div class="sec"><h3>Rekomendasi Nggo Kowe</h3><div class="grid">${rec.slice(0,18).map(p=>card(p)).join('')}</div>
+ <div class="more"><button class="btn" onclick="go('list',{q:'',cat:'',sort:'sold'})">Deleng Sing Liyane</button></div></div>`};
+
+function filtered(){
+ let r=PRODUCTS.filter(p=>{
+  if(S.cat!==''&&p.cat!==S.cat)return false;
+  if(S.q&&!(p.name+' '+CATS[p.cat][0]+' '+ST[p.st].n).toLowerCase().includes(S.q.toLowerCase()))return false;
+  if(S.min&&price(p)<+S.min)return false;if(S.max&&price(p)>+S.max)return false;
+  if(S.rate&&p.rating<4.8)return false;if(S.off&&ST[p.st].b!=='o')return false;return true});
+ const f={sold:(a,b)=>b.sold-a.sold,low:(a,b)=>price(a)-price(b),high:(a,b)=>price(b)-price(a),disc:(a,b)=>b.disc-a.disc,rel:()=>0}[S.sort];
+ return r.sort(f)}
+V.list=()=>{
+ const r=filtered();
+ const title=S.q?`Asil goleti nggo "<b>${esc(S.q)}</b>"`:(S.cat!==''?`Golongan <b>${CATS[S.cat][0]}</b>`:'Kabeh Barang');
+ return `<div class="layout"><aside class="filter">
+ <h4>Golongan</h4>${CATS.map((c,i)=>`<label><input type="radio" name="fc" ${S.cat===i?'checked':''} onchange="S.cat=${i};render()">${c[0]}</label>`).join('')}<label><input type="radio" name="fc" ${S.cat===''?'checked':''} onchange="S.cat='';render()">Kabeh</label>
+ <h4>Regane</h4><div style="display:grid;gap:8px"><input type="number" placeholder="Regane paling murah" value="${S.min}" id="fmin"><input type="number" placeholder="Regane paling larang" value="${S.max}" id="fmax"><button class="btn p" onclick="S.min=$('fmin').value;S.max=$('fmax').value;render()">Terapna</button></div>
+ <h4>Tawaran</h4><label><input type="checkbox" ${S.rate?'checked':''} onchange="S.rate=this.checked;render()">Rating 4,8 munggah</label><label><input type="checkbox" ${S.off?'checked':''} onchange="S.off=this.checked;render()">Official Store</label>
+ <button class="btn" style="width:100%;margin-top:14px" onclick="S.cat='';S.min='';S.max='';S.rate=false;S.off=false;S.q='';$('q').value='';render()">Balekna Filter</button></aside>
+ <section><div class="bar"><div>${title} — ${r.length} barang</div><div>Urutna: <select onchange="S.sort=this.value;render()">${[['rel','Paling Cocog'],['sold','Paling Laris'],['low','Regane Paling Murah'],['high','Regane Paling Larang'],['disc','Diskon Paling Gedhe']].map(o=>`<option value="${o[0]}" ${S.sort===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></div></div>
+ ${r.length?`<div class="grid">${r.map(p=>card(p)).join('')}</div>`:`<div class="empty"><i>🔎</i><h3>Barange ora ketemu</h3><p style="color:var(--t2);margin:8px 0 16px">Coba tembung liyane utawa kurangi filter.</p><button class="btn p" onclick="go('home')">Bali ning Ngarep</button></div>`}</section></div>`};
+
+V.detail=()=>{
+ const p=prod(S.pid),s=ST[p.st],sel=S.sel,tot=price(p)*sel.qty;
+ const rel=PRODUCTS.filter(x=>x.cat===p.cat&&x.id!==p.id).slice(0,6);
+ const tint=['','#fff','#f5f5f5','#fff8e1'];
+ return `<div class="crumb"><a onclick="go('home')">Ngarep</a> › <a onclick="go('list',{cat:${p.cat},q:''})">${CATS[p.cat][0]}</a> › ${esc(p.name.slice(0,50))}…</div>
+ <div class="det"><div class="gal"><div class="big" id="gbig" style="background:${p.bg}">${p.emoji}</div><div class="th">${[0,1,2,3].map(i=>`<div class="${i?'':'on'}" style="background:${tint[i]||p.bg}" onclick="thumb(this,'${tint[i]||p.bg}')">${p.emoji}</div>`).join('')}</div></div>
+ <div class="inf"><h1>${esc(p.name)}</h1>
+ <div class="sm"><span>Wis payu <b>${sold(p.sold)}</b></span><span>★ <b>${p.rating}</b> (${Math.floor(p.sold/7)} ulasan)</span></div>
+ <div class="big">${rp(price(p))}</div>
+ ${p.disc?`<div class="dc"><em style="font-style:normal;background:#ffe0e0;color:var(--r);font-weight:700;padding:2px 6px;border-radius:4px">${p.disc}%</em> <s style="color:#9aa1b1">${rp(p.price)}</s></div>`:''}
+ ${p.vars.length?`<div style="margin-top:16px"><b>Pilih varian:</b> <span style="color:var(--t2)">${esc(sel.v)}</span><div style="margin-top:8px">${p.vars.map(v=>`<span class="chip ${v===sel.v?'on':''}" onclick="S.sel.v='${v.replace(/'/g,"\\'")}';render()">${esc(v)}</span>`).join('')}</div></div>`:''}
+ <div class="tabs"><div>Katrangan Barang</div></div>
+ <p style="line-height:1.7">Kahanan: <b>Anyar</b> • Minimal tuku: <b>1</b> • Golongan: <b>${CATS[p.cat][0]}</b></p><p style="line-height:1.7;margin-top:10px">${esc(p.desc)}</p>
+ <div class="storebox"><div class="av">🏪</div><div style="flex:1"><b>${s.n}</b> ${s.b?`<span class="bd ${s.b==='o'?'o':''}">✓</span>`:''}<div style="color:var(--t2);font-size:12px">${s.b==='o'?'Official Store':s.b==='p'?'Power Merchant':'Bakul Dipercaya'} • ${s.c}</div></div><button class="btn" onclick="toast('Fitur chat bakul mung simulasi')">Chat</button></div></div>
+ <div class="buy"><h4>Atur jumlah lan cathetan</h4>
+ <div><span style="color:var(--t2)">Varian: </span><b>${esc(sel.v||'Standar')}</b></div>
+ <div style="margin-top:12px;display:flex;align-items:center;gap:10px"><div class="qty"><button onclick="qty(-1)">−</button><span>${sel.qty}</span><button onclick="qty(1)">+</button></div><span>Stok: <b>${p.stock}</b></span></div>
+ <div class="row"><span style="color:var(--t2)">Subtotal</span><b>${rp(tot)}</b></div>
+ <button class="btn p big" onclick="addCart(${p.id},S.sel.v,S.sel.qty,true)">+ Kranjang</button>
+ <button class="btn big" onclick="buyNow()">Tuku Langsung</button>
+ <div style="display:flex;justify-content:space-around;margin-top:8px;color:var(--t2)"><span style="cursor:pointer" onclick="toggleWish(${p.id})">${S.wish.includes(p.id)?'♥ Di Wishlist':'♡ Wishlist'}</span><span>↗ Bagekna</span></div></div></div>
+ <div class="sec"><h3>Barang Liyane ning Golongan Kiye</h3><div class="grid">${rel.map(x=>card(x)).join('')||'<p>—</p>'}</div></div>`};
+
+V.wish=()=>{const l=S.wish.map(prod);return `<div class="sec" style="margin-top:16px"><h3>Wishlist Saya</h3>${l.length?`<div class="grid">${l.map(p=>card(p)).join('')}</div>`:`<div class="empty"><i>💔</i><h3>Wishlist masih kosong</h3><p style="color:var(--t2);margin:8px 0 16px">Tekan ikon ♡ pada produk untuk menyimpannya.</p><button class="btn p" onclick="go('home')">Cari Produk</button></div>`}</div>`};
+
+function groups(items){const g={};items.forEach(i=>{const p=prod(i.pid);(g[p.st]=g[p.st]||[]).push(i)});return g}
+V.cart=()=>{
+ if(!S.cart.length)return `<div class="empty" style="margin-top:16px"><i>🛒</i><h3>Waduh, kranjang blanjamu kosong</h3><p style="color:var(--t2);margin:8px 0 16px">Ayo diisi barang sing mbok karepi!</p><button class="btn p" onclick="go('home')">Wiwit Blanja</button></div>`;
+ const chk=S.cart.filter(i=>i.on),tot=chk.reduce((a,i)=>a+price(prod(i.pid))*i.qty,0),g=groups(S.cart);
+ return `<h2 style="margin-top:16px">Kranjang</h2><div class="two"><div class="box">
+ <label style="display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:12px"><input type="checkbox" class="chk" ${S.cart.every(i=>i.on)?'checked':''} onchange="S.cart.forEach(i=>i.on=this.checked);save('cart');render()"> Pilih Kabeh <span style="color:var(--t2);font-weight:400">(${S.cart.length})</span></label>
+ ${Object.keys(g).map(k=>`<div class="grp"><div class="sh"><span class="bd ${ST[k].b==='o'?'o':''}">✓</span>${ST[k].n} <span style="color:var(--t2);font-weight:400">• ${ST[k].c}</span></div>
+ ${g[k].map(i=>{const p=prod(i.pid),idx=S.cart.indexOf(i);return `<div class="it"><input type="checkbox" class="chk" ${i.on?'checked':''} onchange="S.cart[${idx}].on=this.checked;save('cart');render()"><div class="th" style="background:${p.bg}">${p.emoji}</div><div class="d"><div class="n">${esc(p.name)}</div><div class="v">${i.v?'Varian: '+esc(i.v):''}</div><div class="p">${rp(price(p))}</div>
+ <div class="ac"><button class="x" onclick="toggleWish(${p.id})" title="Wishlist">${S.wish.includes(p.id)?'♥':'♡'}</button><button class="x" onclick="rmCart(${idx})" title="Hapus">🗑</button><div class="qty"><button onclick="cq(${idx},-1)">−</button><span>${i.qty}</span><button onclick="cq(${idx},1)">+</button></div></div></div></div>`}).join('')}</div>`).join('')}
+ </div><div class="box sum" style="position:sticky;top:130px"><h3>Ringkesan Blanja</h3><div class="l"><span>Total Regane (${chk.reduce((a,i)=>a+i.qty,0)} barang)</span><span>${rp(tot)}</span></div><div class="l t"><span>Total</span><span>${rp(tot)}</span></div>
+ <button class="btn p big" ${chk.length?'':'disabled'} onclick="checkoutCart()">Tuku (${chk.length})</button></div></div>`};
+
+function totals(){
+ const c=S.co,items=c.items,sub=items.reduce((a,i)=>a+price(prod(i.pid))*i.qty,0),n=Object.keys(groups(items)).length;
+ const ship=SHIP[c.ship][2]*n;let dis=0,sd=0;
+ if(c.v==='HEMAT10')dis=Math.min(50000,sub*.1);if(c.v==='ONGKIR')sd=Math.min(15000,ship);
+ return {sub,n,ship,dis,sd,fee:1000,total:sub+ship+1000-dis-sd}}
+V.checkout=()=>{
+ const c=S.co,t=totals(),g=groups(c.items),a=S.addr;
+ return `<h2 style="margin-top:16px">Checkout</h2><div class="two"><div>
+ <div class="box" style="margin-bottom:16px"><h3>Alamat Pangiriman</h3><div class="fg">
+ <input class="inp" id="a1" placeholder="Jenenge sing nampa" value="${esc(a.nama)}"><input class="inp" id="a2" placeholder="No. HP (08xxxxxxxxxx)" value="${esc(a.hp)}">
+ <input class="inp full" id="a4" placeholder="Kota / Kecamatan" value="${esc(a.kota)}"><textarea class="inp full" id="a3" rows="2" placeholder="Alamat lengkap (dalan, nomer, RT/RW, kode pos)">${esc(a.alamat)}</textarea></div></div>
+ <div class="box" style="margin-bottom:16px"><h3>Dhaftar Pesenan</h3>${Object.keys(g).map(k=>`<div class="grp"><div class="sh"><span class="bd ${ST[k].b==='o'?'o':''}">✓</span>${ST[k].n}</div>${g[k].map(i=>{const p=prod(i.pid);return `<div class="it"><div class="th" style="background:${p.bg}">${p.emoji}</div><div class="d"><div class="n">${esc(p.name)}</div><div class="v">${i.v?esc(i.v)+' • ':''}${i.qty} barang</div><div class="p">${rp(price(p)*i.qty)}</div></div></div>`}).join('')}</div>`).join('')}
+ <h3 style="margin-top:6px;font-size:15px">Pilih Pangiriman</h3>${Object.keys(SHIP).map(k=>`<div class="opt ${c.ship===k?'on':''}" onclick="S.co.ship='${k}';render()"><span>🚚</span><div><b>${SHIP[k][0]}</b><small>Kira-kira ${SHIP[k][1]}</small></div><b>${rp(SHIP[k][2])}</b></div>`).join('')}</div>
+ <div class="box"><h3>Cara Mayar</h3>${PAY.map(p=>`<div class="opt ${c.pay===p[0]?'on':''}" onclick="S.co.pay='${p[0]}';render()"><span style="font-size:22px">${p[2]}</span><div><b>${p[1]}</b></div><span>${c.pay===p[0]?'●':'○'}</span></div>`).join('')}</div></div>
+ <div class="box sum" style="position:sticky;top:130px"><h3>Ringkesan Blanja</h3>
+ <div style="display:flex;gap:8px;margin-bottom:12px"><input class="inp" id="vc" placeholder="Kode voucher" value="${c.v||''}" style="flex:1;min-width:0"><button class="btn" onclick="applyV()">Nganggo</button></div>
+ <div style="font-size:12px;color:var(--t2);margin-bottom:8px">Coba: <b>HEMAT10</b> (diskon 10%, maksimal Rp50rb) atau <b>ONGKIR</b> (potongan ongkir maksimal Rp15rb)</div>
+ <div class="l"><span>Total Regane Barang</span><span>${rp(t.sub)}</span></div><div class="l"><span>Ongkos Kirim (${t.n} toko)</span><span>${rp(t.ship)}</span></div><div class="l"><span>Ragad Layanan</span><span>${rp(t.fee)}</span></div>
+ ${t.dis?`<div class="l" style="color:var(--g)"><span>Diskon Voucher</span><span>−${rp(t.dis)}</span></div>`:''}${t.sd?`<div class="l" style="color:var(--g)"><span>Diskon Ongkir</span><span>−${rp(t.sd)}</span></div>`:''}
+ <div class="l t"><span>Total Tagihan</span><span>${rp(t.total)}</span></div><button class="btn p big" onclick="placeOrder()">Mayar Saiki</button>
+ <p style="font-size:11px;color:var(--t2);margin-top:10px;text-align:center">Yen dilanjutna, kowe setuju karo Syarat lan Ketentuan BlanjaKu</p></div></div>`};
+
+V.success=()=>{const o=S.done;return `<div class="box ok" style="margin-top:20px"><i>${o.st===0?'⏳':'🎉'}</i><h2 style="margin:10px 0">${o.st===0?'Rampungna Mayarmu':'Pesenan Kasil Digawe!'}</h2>
+ <p style="color:var(--t2)">No. Pesenan: <b style="color:var(--t)">${o.id}</b></p>
+ ${o.st===0?`<div style="background:var(--gl);display:inline-block;margin:16px;padding:16px 28px;border-radius:12px"><div style="font-size:12px;color:var(--t2)">${['gopay','dana','qris'].includes(o.pay)?'Kode Pembayaran':'Nomor Virtual Account'}</div><div style="font-size:26px;font-weight:800;letter-spacing:2px">${o.va}</div><div style="margin-top:6px">Total: <b>${rp(o.total)}</b></div></div>`:`<p style="margin:16px 0">Total: <b>${rp(o.total)}</b> — mayar pas barang teka.</p>`}
+ <div style="display:flex;gap:10px;justify-content:center"><button class="btn" onclick="go('home')">Terus Blanja</button><button class="btn p" onclick="go('orders')">Deleng Pesenan</button></div></div>`};
+
+V.orders=()=>{
+ if(!S.orders.length)return `<div class="empty" style="margin-top:16px"><i>🧾</i><h3>Durung ana transaksi</h3><p style="color:var(--t2);margin:8px 0 16px">Pesenanmu bakal metu ning kene.</p><button class="btn p" onclick="go('home')">Wiwit Blanja</button></div>`;
+ return `<div class="box" style="margin-top:16px"><h3>Dhaftar Transaksi</h3>${S.orders.map((o,i)=>`<div class="ord"><div class="hd"><span>🛍 ${o.date} • <b>${o.id}</b></span><span class="stt s${o.st}">${STAT[o.st]}</span></div>
+ ${o.items.map(i=>`<div class="it" style="margin-bottom:8px"><div class="th" style="background:${i.bg};width:54px;height:54px;font-size:28px">${i.emoji}</div><div class="d"><div class="n">${esc(i.name)}</div><div class="v">${i.qty} x ${rp(i.price)}${i.v?' • '+esc(i.v):''}</div></div></div>`).join('')}
+ <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--b);padding-top:10px;flex-wrap:wrap;gap:8px"><div>Total Blanja <b style="font-size:16px">${rp(o.total)}</b></div>
+ ${o.st<3?`<button class="btn p" onclick="advance(${i})">${['Mayar (Simulasi)','Simulasina Pangiriman','Pesenan Wis Ditampa'][o.st]}</button>`:`<button class="btn" onclick="go('home')">Tuku Maning</button>`}</div></div>`).join('')}</div>`};
+
+/* ===== Actions ===== */
+function render(){$('app').innerHTML=V[S.view]();renderBadges();renderAuth();if(S.view==='home'){startCar();tick()}else stopCar()}
+function doSearch(e){e.preventDefault();S.q=$('q').value.trim();S.cat='';S.sort='rel';go('list')}
+function openProduct(id){S.pid=id;S.sel={v:prod(id).vars[0]||'',qty:1};go('detail')}
+function thumb(el,bg){document.querySelectorAll('.gal .th div').forEach(d=>d.classList.remove('on'));el.classList.add('on');$('gbig').style.background=bg}
+function qty(d){const p=prod(S.pid);S.sel.qty=Math.max(1,Math.min(p.stock,S.sel.qty+d));render()}
+function toggleWish(id){const i=S.wish.indexOf(id);i<0?(S.wish.push(id),toast('Wis ditambahna ning Wishlist')):(S.wish.splice(i,1),toast('Wis dibuang saka Wishlist'));save('wish');render()}
+function addCart(pid,v,q,msg){const e=S.cart.find(i=>i.pid===pid&&i.v===v);e?e.qty=Math.min(prod(pid).stock,e.qty+q):S.cart.push({pid,v,qty:q,on:true});save('cart');renderBadges();if(msg)toast('✓ Barang wis mlebu kranjang')}
+function rmCart(i){S.cart.splice(i,1);save('cart');render()}
+function cq(i,d){S.cart[i].qty=Math.max(1,Math.min(prod(S.cart[i].pid).stock,S.cart[i].qty+d));save('cart');render()}
+function needLogin(fn){if(S.user)return true;S.after=fn;authModal('in');toast('Mlebu disit ya');return false}
+function startCo(items,back){if(!needLogin(()=>startCo(items,back)))return;S.co={items,ship:'reg',pay:'bca',v:'',back};go('checkout')}
+function buyNow(){startCo([{pid:S.pid,v:S.sel.v,qty:S.sel.qty}],'direct')}
+function checkoutCart(){startCo(S.cart.filter(i=>i.on).map(i=>({pid:i.pid,v:i.v,qty:i.qty})),'cart')}
+function applyV(){const v=$('vc').value.trim().toUpperCase();if(!v){S.co.v='';render();return}if(['HEMAT10','ONGKIR'].includes(v)){S.co.v=v;render();toast('Voucher '+v+' kasil dinggo')}else toast('Kode voucher ora valid')}
+function placeOrder(){
+ const a={nama:$('a1').value.trim(),hp:$('a2').value.trim(),kota:$('a4').value.trim(),alamat:$('a3').value.trim()};
+ if(!a.nama||!a.hp||!a.kota||!a.alamat){toast('Lengkapana alamat pangiriman disit ya');return}
+ if(!/^(08|\+62|62)\d{7,13}$/.test(a.hp.replace(/[\s-]/g,''))){toast('Nomer HP ora valid');return}
+ S.addr=a;save('addr');S.co.v=S.co.v||'';const t=totals(),d=new Date();
+ const o={id:'INV/'+d.toISOString().slice(0,10).replace(/-/g,'')+'/'+Math.floor(Math.random()*9e6+1e6),date:d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}),total:t.total,pay:S.co.pay,st:S.co.pay==='cod'?1:0,
+  va:({bca:'39',mandiri:'88',bri:'26'}[S.co.pay]||'80')+String(Math.floor(Math.random()*9e12+1e12)),
+  items:S.co.items.map(i=>{const p=prod(i.pid);return {name:p.name,emoji:p.emoji,bg:p.bg,price:price(p),qty:i.qty,v:i.v}})};
+ S.orders.unshift(o);save('orders');
+ if(S.co.back==='cart'){S.cart=S.cart.filter(i=>!i.on);save('cart')}
+ S.done=o;S.co=null;go('success');
+}
+function advance(i){S.orders[i].st++;save('orders');render();toast('Status: '+STAT[S.orders[i].st])}
+function authModal(tab){
+ $('modal').innerHTML=`<div class="ov" onclick="if(event.target===this)closeM()"><div class="md"><button class="x" onclick="closeM()">✕</button>
+ <h3>${tab==='in'?'Mlebu ning BlanjaKu':'Ndaftar Saiki'}</h3><p class="s">${tab==='in'?'Durung duwe akun?':'Wis duwe akun?'} <a style="color:var(--g);cursor:pointer;font-weight:700" onclick="authModal('${tab==='in'?'up':'in'}')">${tab==='in'?'Ndaftar':'Mlebu'}</a></p>
+ ${tab==='up'?'<input class="inp" id="n1" placeholder="Jeneng lengkap">':''}<input class="inp" id="n2" placeholder="Email utawa nomer HP"><input class="inp" id="n3" type="password" placeholder="Sandi (minimal 6 karakter)">
+ <button class="btn p big" onclick="doAuth('${tab}')">${tab==='in'?'Mlebu':'Ndaftar'}</button><p style="font-size:11px;color:var(--t2);margin-top:12px;text-align:center">Demo: data akun mung disimpen ning browser kowe.</p></div></div>`}
+function closeM(){$('modal').innerHTML=''}
+function doAuth(tab){
+ const id=$('n2').value.trim(),pw=$('n3').value,nm=tab==='up'?$('n1').value.trim():'';
+ if(!id||pw.length<6){toast('Isenana email/HP lan sandi (minimal 6 karakter)');return}
+ if(tab==='up'&&!nm){toast('Jeneng lengkap kudu diisi');return}
+ S.user={name:nm||id.split('@')[0].replace(/^./,c=>c.toUpperCase()),id};save('user');closeM();renderAuth();toast('Sugeng rawuh, '+S.user.name+'!');
+ if(S.after){const f=S.after;S.after=null;f()}}
+function logout(){if(confirm('Metu saka akun?')){S.user=null;save('user');renderAuth();toast('Kowe wis metu')}}
+
+/* carousel & countdown */
+let ci=0,ct,cdt;
+function slide(i){ci=i;document.querySelectorAll('.slide').forEach((s,j)=>s.classList.toggle('on',j===i));document.querySelectorAll('.dots i').forEach((s,j)=>s.classList.toggle('on',j===i))}
+function startCar(){stopCar();ct=setInterval(()=>slide((ci+1)%BANNERS.length),4500)}
+function stopCar(){clearInterval(ct);clearInterval(cdt)}
+function tick(){
+ const f=()=>{const e=$('cd');if(!e)return;const n=new Date(),end=new Date(n);end.setHours(n.getHours()+3-(n.getHours()%3),0,0,0);
+  const s=Math.floor((end-n)/1e3),p=x=>String(x).padStart(2,'0');e.innerHTML=`<b>${p(Math.floor(s/3600))}</b>:<b>${p(Math.floor(s%3600/60))}</b>:<b>${p(s%60)}</b>`};
+ f();cdt=setInterval(f,1000)}
+
+/* init */
+$('catmenu').innerHTML=CATS.map((c,i)=>`<div onclick="go('list',{cat:${i},q:''});$('q').value=''"><span>${c[1]}</span>${c[0]}</div>`).join('');
+$('trend').innerHTML=['kampas rem','busi','obeng','kunci inggris','aki','filter oli','laptop','sepatu','hijab','helm'].map(k=>`<a onclick="$('q').value='${k}';S.q='${k}';S.cat='';go('list')">${k}</a>`).join('');
+render();
+</script>
+</body>
+</html>
